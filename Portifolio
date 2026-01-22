@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Débora Francisco</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background: #1f3c88;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1em;
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      color: #1f3c88;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      background: #1f3c88;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    a {
+      color: #1f3c88;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="611867988_4265719250372138_6143618495980950370_n.jpg" alt="Débora Francisco" style="width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid #fff;margin-bottom:15px;" />
+  <h1>Débora Francisco</h1>
+  <p>Marketing Digital & Tecnologia | Social Media | Suporte TI</p>
+  <p>📍 Angola | 🌍 Disponível para trabalho remoto</p>
+</header>
+
+<section>
+  <h2>Sobre mim</h2>
+  <div class="card">
+    <p>Sou uma profissional em início de carreira com atuação em <strong>Marketing Digital e Tecnologia</strong>, com experiência em gestão de redes sociais, criação de conteúdo, suporte técnico, desenvolvimento web básico e gestão de projetos. Atuei em ambiente de software factory e em projetos multidisciplinares, incluindo a <strong>Semana Mundial do Espaço</strong>, onde alcancei o <strong>2º lugar</strong> como gestora de projeto.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Projetos de Marketing Digital</h2>
+  <div class="card">
+    <h3>Gestão de Redes Sociais – 3M Maria Chic</h3>
+    <ul>
+      <li>Planejamento e criação de conteúdos digitais</li>
+      <li>Gestão da presença online da marca</li>
+      <li>Apoio na identidade visual</li>
+      <li>Análise básica de engajamento</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projetos de Tecnologia</h2>
+  <div class="card">
+    <h3>Sistema Backend com Suporte a IA</h3>
+    <ul>
+      <li>Desenvolvimento backend com Python e Flask</li>
+      <li>Integração de APIs de Inteligência Artificial</li>
+      <li>Geração de respostas automatizadas</li>
+      <li>Documentação básica do sistema</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Gestão de Projetos</h2>
+  <div class="card">
+    <h3>Semana Mundial do Espaço – World Space Week</h3>
+    <ul>
+      <li>Atuação como gestora de projeto</li>
+      <li>Planejamento e organização de atividades</li>
+      <li>Coordenação de equipe e comunicação</li>
+      <li>Projeto classificado em <strong>2º lugar</strong></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Competências</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Marketing:</strong> Social Media, Criação de Conteúdo, Canva</li>
+      <li><strong>Tecnologia:</strong> HTML, CSS, JavaScript (básico), Python (básico), APIs REST</li>
+      <li><strong>Ferramentas:</strong> Git, GitHub, ChatGPT, Google Gemini</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Contato</h2>
+  <div class="card">
+    <p>📧 Email: <a href="mailto:deboradamiao0@gmail.com">deboradamiao0@gmail.com</a></p>
+    <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/débora-francisco-50bb1a344" target="_blank">Perfil profissional</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 – Débora Francisco | Portfólio Profissional</p>
+</footer>
+
+</body>
+</html>
